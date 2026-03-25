@@ -1,0 +1,128 @@
+# Guide
+
+Welcome to the Clarity theme guide. This theme is designed for AI products, focusing on minimalism, readability, and elegance.
+
+> "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away." — Antoine de Saint-Exupéry
+
+## Features
+
+- **Soft gradient backgrounds**: A subtle radial gradient that adds depth without distraction.
+- **Minimalist UI**: Clean borders, transparent backgrounds, and blurred navigation.
+- **Lots of whitespace**: Large padding and margins to let the content breathe.
+- **Card-based information blocks**: Bento grid layout for organizing complex information.
+- **Editorial typography**: Playfair Display for headings, Inter for body text.
+
+## Callouts
+
+Callouts are styled with soft backgrounds, rounded corners, and elegant typography.
+
+:::tip Editorial Tip
+Use the `tip` callout to highlight best practices or recommended approaches.
+:::
+
+:::info Information
+The `info` callout is perfect for general notes or additional context.
+:::
+
+:::warning Caution
+Use the `warning` callout when users need to be careful about a specific action.
+:::
+
+:::danger Danger
+The `danger` callout should be reserved for destructive or irreversible actions.
+:::
+
+## Tabs & Steps
+
+import { Tabs, Tab, Steps, Badge, PackageManagerTabs } from '@theme';
+
+<Tabs>
+  <Tab label="React">
+    ```tsx
+    function App() {
+      return <div>Hello World</div>
+    }
+    ```
+  </Tab>
+  <Tab label="Vue">
+    ```vue
+    <template>
+      <div>Hello World</div>
+    </template>
+    ```
+  </Tab>
+</Tabs>
+
+<PackageManagerTabs command="install @rspress/core" />
+
+<Steps>
+### Install the package
+First, install the package using your preferred package manager.
+
+### Configure the theme
+Update your `rspress.config.ts` to use the new theme.
+
+### Start the dev server
+Run `npm run dev` to see your changes locally.
+</Steps>
+
+## Badges
+
+You can use badges to highlight specific terms or versions:
+
+- <Badge type="info">New</Badge> Added support for dark mode.
+- <Badge type="tip">Beta</Badge> Try the new AI search feature.
+- <Badge type="warning">Deprecated</Badge> The old API will be removed in v2.0.
+- <Badge type="danger">Error</Badge> Failed to connect to the server.
+
+## Blockquotes
+
+Blockquotes are styled with a large serif font to give them an editorial feel.
+
+> "Good design is making something intelligible and memorable. Great design is making something memorable and meaningful."
+>
+> — Dieter Rams
+
+## Tables
+
+Tables have been redesigned to be clean, borderless (vertically), and spacious.
+
+| Component | Description | Status |
+| :--- | :--- | :--- |
+| **Callouts** | Used for displaying important alerts or notes. | <Badge type="tip">Updated</Badge> |
+| **Tabs** | Switch between different code snippets or content. | <Badge type="tip">Updated</Badge> |
+| **Tables** | Display tabular data with plenty of whitespace. | <Badge type="info">New</Badge> |
+| **Blockquotes** | Highlight quotes with editorial typography. | <Badge type="info">New</Badge> |
+
+## Code Example
+
+Here is an example of how code blocks look in this theme, complete with a title and syntax highlighting. For more details, check out the [Rspress Documentation](https://rspress.dev).
+
+```typescript title="rspress.config.ts"
+import { defineConfig } from 'rspress/config';
+import path from 'path';
+
+export default defineConfig({
+  root: path.join(__dirname, 'docs'),
+  title: 'Clarity',
+  description: 'AI Product Minimalism Theme',
+  themeConfig: {
+    // ...
+  },
+});
+```
+
+## Bento Grid Layout
+
+You can use the bento grid layout in your markdown files by using the `bento-grid` and `bento-card` classes:
+
+<div className="bento-grid">
+  <div className="bento-card">
+    <h3>Design</h3>
+    <p>Focus on content with a distraction-free layout.</p>
+  </div>
+  <div className="bento-card">
+    <h3>Performance</h3>
+    <p>Lightning fast page loads with Rsbuild.</p>
+  </div>
+</div>

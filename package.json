@@ -1,0 +1,26 @@
+{
+  "name": "rspress-theme-",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "rspress dev",
+    "build": "rspress build",
+    "preview": "rspress preview",
+    "clean": "rm -rf doc_build",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@rspress/core": "^2.0.5",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "typescript": "~5.8.2"
+  },
+  "packageManager": "pnpm@10.33.0"
+}

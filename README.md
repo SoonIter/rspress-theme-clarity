@@ -6,9 +6,9 @@ A minimalist, AI-native documentation theme for [Rspress](https://rspress.dev), 
 
 | Light | Dark |
 | :---: | :---: |
-| ![Home Light](/screenshot-home.png) | ![Home Dark](/screenshot-home-dark.png) |
+| ![Home Light](./screenshot-home.png) | ![Home Dark](./screenshot-home-dark.png) |
 
-![Guide Page](/screenshot-guide.png)
+![Guide Page](./screenshot-guide.png)
 
 - Clean monochrome design with light/dark mode support
 - Editorial typography pairing: Playfair Display (headings) + Inter (body)
